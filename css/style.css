@@ -1,0 +1,38 @@
+.home1{
+    background-image: url('../image/alexandru-stavrica-170390-800x760.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 100vh;
+    text-align: center;
+}
+.home2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.562);
+    height: 100%;
+    width: 100%;
+
+}
+.home3 h2::after{
+    content: "|";
+    animation-name: mahmoud;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+
+}
+@keyframes mahmoud {
+    10%{content: "|";}
+    20%{content: "fr|";}
+    30%{content: "fro|";}
+    40%{content: "front|";}
+    50%{content: "frontend|";}
+    60%{content: "front|";}
+    70%{content: "fron|";}
+    80%{content: "fron|";}
+    90%{content: "fr|";}
+    100%{content: "|";}
+    
+    
+}
